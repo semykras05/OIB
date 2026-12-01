@@ -8,4 +8,6 @@
   <Project Path="P3.2. PBKDF2/P3.2. PBKDF2.csproj" />
   <Project Path="P4.1. VernamCipher/P4.1. VernamCipher.csproj" />
   <Project Path="P4.2. VernamCrack/P4.2. VernamCrack.csproj" />
+  <Project Path="P5.1. SymmetricRandom/P5.1. SymmetricRandom.csproj" />
+  <Project Path="P5.2. SymmetricPBKDF2/P5.2. SymmetricPBKDF2.csproj" />
 </Solution>

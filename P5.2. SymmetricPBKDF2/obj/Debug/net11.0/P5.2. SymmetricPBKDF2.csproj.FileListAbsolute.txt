@@ -1,0 +1,17 @@
+/Users/semykras/OIB/P5.2. SymmetricPBKDF2/bin/Debug/net11.0/P5.2. SymmetricPBKDF2
+/Users/semykras/OIB/P5.2. SymmetricPBKDF2/bin/Debug/net11.0/P5.2. SymmetricPBKDF2.deps.json
+/Users/semykras/OIB/P5.2. SymmetricPBKDF2/bin/Debug/net11.0/P5.2. SymmetricPBKDF2.runtimeconfig.json
+/Users/semykras/OIB/P5.2. SymmetricPBKDF2/bin/Debug/net11.0/P5.2. SymmetricPBKDF2.runtimeconfig.dev.json
+/Users/semykras/OIB/P5.2. SymmetricPBKDF2/bin/Debug/net11.0/P5.2. SymmetricPBKDF2.dll
+/Users/semykras/OIB/P5.2. SymmetricPBKDF2/bin/Debug/net11.0/P5.2. SymmetricPBKDF2.pdb
+/Users/semykras/OIB/P5.2. SymmetricPBKDF2/obj/Debug/net11.0/P5.2. SymmetricPBKDF2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/semykras/OIB/P5.2. SymmetricPBKDF2/obj/Debug/net11.0/P5.2. SymmetricPBKDF2.AssemblyInfoInputs.cache
+/Users/semykras/OIB/P5.2. SymmetricPBKDF2/obj/Debug/net11.0/P5.2. SymmetricPBKDF2.AssemblyInfo.cs
+/Users/semykras/OIB/P5.2. SymmetricPBKDF2/obj/Debug/net11.0/P5.2. SymmetricPBKDF2.csproj.CoreCompileInputs.cache
+/Users/semykras/OIB/P5.2. SymmetricPBKDF2/obj/Debug/net11.0/P5.2. SymmetricPBKDF2.sourcelink.json
+/Users/semykras/OIB/P5.2. SymmetricPBKDF2/obj/Debug/net11.0/P5.2. SymmetricPBKDF2.dll
+/Users/semykras/OIB/P5.2. SymmetricPBKDF2/obj/Debug/net11.0/refint/P5.2. SymmetricPBKDF2.dll
+/Users/semykras/OIB/P5.2. SymmetricPBKDF2/obj/Debug/net11.0/P5.2. SymmetricPBKDF2.pdb
+/Users/semykras/OIB/P5.2. SymmetricPBKDF2/obj/Debug/net11.0/P5.2. SymmetricPBKDF2.genruntimeconfig.cache
+/Users/semykras/OIB/P5.2. SymmetricPBKDF2/obj/Debug/net11.0/ref/P5.2. SymmetricPBKDF2.dll
+/Users/semykras/OIB/P5.2. SymmetricPBKDF2/obj/Debug/net11.0/P5.2. Sy.F0849E92.Up2Date

@@ -1,0 +1,17 @@
+/Users/semykras/OIB/P5.1. SymmetricRandom/bin/Debug/net11.0/P5.1. SymmetricRandom
+/Users/semykras/OIB/P5.1. SymmetricRandom/bin/Debug/net11.0/P5.1. SymmetricRandom.deps.json
+/Users/semykras/OIB/P5.1. SymmetricRandom/bin/Debug/net11.0/P5.1. SymmetricRandom.runtimeconfig.json
+/Users/semykras/OIB/P5.1. SymmetricRandom/bin/Debug/net11.0/P5.1. SymmetricRandom.runtimeconfig.dev.json
+/Users/semykras/OIB/P5.1. SymmetricRandom/bin/Debug/net11.0/P5.1. SymmetricRandom.dll
+/Users/semykras/OIB/P5.1. SymmetricRandom/bin/Debug/net11.0/P5.1. SymmetricRandom.pdb
+/Users/semykras/OIB/P5.1. SymmetricRandom/obj/Debug/net11.0/P5.1. SymmetricRandom.GeneratedMSBuildEditorConfig.editorconfig
+/Users/semykras/OIB/P5.1. SymmetricRandom/obj/Debug/net11.0/P5.1. SymmetricRandom.AssemblyInfoInputs.cache
+/Users/semykras/OIB/P5.1. SymmetricRandom/obj/Debug/net11.0/P5.1. SymmetricRandom.AssemblyInfo.cs
+/Users/semykras/OIB/P5.1. SymmetricRandom/obj/Debug/net11.0/P5.1. SymmetricRandom.csproj.CoreCompileInputs.cache
+/Users/semykras/OIB/P5.1. SymmetricRandom/obj/Debug/net11.0/P5.1. SymmetricRandom.sourcelink.json
+/Users/semykras/OIB/P5.1. SymmetricRandom/obj/Debug/net11.0/P5.1. SymmetricRandom.dll
+/Users/semykras/OIB/P5.1. SymmetricRandom/obj/Debug/net11.0/refint/P5.1. SymmetricRandom.dll
+/Users/semykras/OIB/P5.1. SymmetricRandom/obj/Debug/net11.0/P5.1. SymmetricRandom.pdb
+/Users/semykras/OIB/P5.1. SymmetricRandom/obj/Debug/net11.0/P5.1. SymmetricRandom.genruntimeconfig.cache
+/Users/semykras/OIB/P5.1. SymmetricRandom/obj/Debug/net11.0/ref/P5.1. SymmetricRandom.dll
+/Users/semykras/OIB/P5.1. SymmetricRandom/obj/Debug/net11.0/P5.1. Sy.6E3CA1A8.Up2Date
