@@ -1,0 +1,17 @@
+/Users/semykras/OIB/P8.1. AuthAndRoles/bin/Debug/net11.0/P8.1. AuthAndRoles
+/Users/semykras/OIB/P8.1. AuthAndRoles/bin/Debug/net11.0/P8.1. AuthAndRoles.deps.json
+/Users/semykras/OIB/P8.1. AuthAndRoles/bin/Debug/net11.0/P8.1. AuthAndRoles.runtimeconfig.json
+/Users/semykras/OIB/P8.1. AuthAndRoles/bin/Debug/net11.0/P8.1. AuthAndRoles.runtimeconfig.dev.json
+/Users/semykras/OIB/P8.1. AuthAndRoles/bin/Debug/net11.0/P8.1. AuthAndRoles.dll
+/Users/semykras/OIB/P8.1. AuthAndRoles/bin/Debug/net11.0/P8.1. AuthAndRoles.pdb
+/Users/semykras/OIB/P8.1. AuthAndRoles/obj/Debug/net11.0/P8.1. AuthAndRoles.GeneratedMSBuildEditorConfig.editorconfig
+/Users/semykras/OIB/P8.1. AuthAndRoles/obj/Debug/net11.0/P8.1. AuthAndRoles.AssemblyInfoInputs.cache
+/Users/semykras/OIB/P8.1. AuthAndRoles/obj/Debug/net11.0/P8.1. AuthAndRoles.AssemblyInfo.cs
+/Users/semykras/OIB/P8.1. AuthAndRoles/obj/Debug/net11.0/P8.1. AuthAndRoles.csproj.CoreCompileInputs.cache
+/Users/semykras/OIB/P8.1. AuthAndRoles/obj/Debug/net11.0/P8.1. AuthAndRoles.sourcelink.json
+/Users/semykras/OIB/P8.1. AuthAndRoles/obj/Debug/net11.0/P8.1. AuthAndRoles.dll
+/Users/semykras/OIB/P8.1. AuthAndRoles/obj/Debug/net11.0/refint/P8.1. AuthAndRoles.dll
+/Users/semykras/OIB/P8.1. AuthAndRoles/obj/Debug/net11.0/P8.1. AuthAndRoles.pdb
+/Users/semykras/OIB/P8.1. AuthAndRoles/obj/Debug/net11.0/P8.1. AuthAndRoles.genruntimeconfig.cache
+/Users/semykras/OIB/P8.1. AuthAndRoles/obj/Debug/net11.0/ref/P8.1. AuthAndRoles.dll
+/Users/semykras/OIB/P8.1. AuthAndRoles/obj/Debug/net11.0/P8.1. Au.25548CEB.Up2Date

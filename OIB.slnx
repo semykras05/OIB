@@ -13,4 +13,5 @@
   <Project Path="P6.1. RsaInMemory/P6.1. RsaInMemory.csproj" />
   <Project Path="P6.2. RsaContainerAndXml/P6.2. RsaContainerAndXml.csproj" />
   <Project Path="P7.1. DigitalSignature/P7.1. DigitalSignature.csproj" />
+  <Project Path="P8.1. AuthAndRoles/P8.1. AuthAndRoles.csproj" />
 </Solution>
