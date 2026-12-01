@@ -6,4 +6,6 @@
   <Project Path="P2.3. HMAC/P2.3. HMAC.csproj" />
   <Project Path="P3.1. SaltedHash/P3.1. SaltedHash.csproj" />
   <Project Path="P3.2. PBKDF2/P3.2. PBKDF2.csproj" />
+  <Project Path="P4.1. VernamCipher/P4.1. VernamCipher.csproj" />
+  <Project Path="P4.2. VernamCrack/P4.2. VernamCrack.csproj" />
 </Solution>

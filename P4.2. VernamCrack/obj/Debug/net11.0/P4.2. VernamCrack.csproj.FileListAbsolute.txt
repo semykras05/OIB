@@ -1,0 +1,17 @@
+/Users/semykras/OIB/P4.2. VernamCrack/bin/Debug/net11.0/P4.2. VernamCrack
+/Users/semykras/OIB/P4.2. VernamCrack/bin/Debug/net11.0/P4.2. VernamCrack.deps.json
+/Users/semykras/OIB/P4.2. VernamCrack/bin/Debug/net11.0/P4.2. VernamCrack.runtimeconfig.json
+/Users/semykras/OIB/P4.2. VernamCrack/bin/Debug/net11.0/P4.2. VernamCrack.runtimeconfig.dev.json
+/Users/semykras/OIB/P4.2. VernamCrack/bin/Debug/net11.0/P4.2. VernamCrack.dll
+/Users/semykras/OIB/P4.2. VernamCrack/bin/Debug/net11.0/P4.2. VernamCrack.pdb
+/Users/semykras/OIB/P4.2. VernamCrack/obj/Debug/net11.0/P4.2. VernamCrack.GeneratedMSBuildEditorConfig.editorconfig
+/Users/semykras/OIB/P4.2. VernamCrack/obj/Debug/net11.0/P4.2. VernamCrack.AssemblyInfoInputs.cache
+/Users/semykras/OIB/P4.2. VernamCrack/obj/Debug/net11.0/P4.2. VernamCrack.AssemblyInfo.cs
+/Users/semykras/OIB/P4.2. VernamCrack/obj/Debug/net11.0/P4.2. VernamCrack.csproj.CoreCompileInputs.cache
+/Users/semykras/OIB/P4.2. VernamCrack/obj/Debug/net11.0/P4.2. VernamCrack.sourcelink.json
+/Users/semykras/OIB/P4.2. VernamCrack/obj/Debug/net11.0/P4.2. VernamCrack.dll
+/Users/semykras/OIB/P4.2. VernamCrack/obj/Debug/net11.0/refint/P4.2. VernamCrack.dll
+/Users/semykras/OIB/P4.2. VernamCrack/obj/Debug/net11.0/P4.2. VernamCrack.pdb
+/Users/semykras/OIB/P4.2. VernamCrack/obj/Debug/net11.0/P4.2. VernamCrack.genruntimeconfig.cache
+/Users/semykras/OIB/P4.2. VernamCrack/obj/Debug/net11.0/ref/P4.2. VernamCrack.dll
+/Users/semykras/OIB/P4.2. VernamCrack/obj/Debug/net11.0/P4.2. Ve.BCB2D744.Up2Date

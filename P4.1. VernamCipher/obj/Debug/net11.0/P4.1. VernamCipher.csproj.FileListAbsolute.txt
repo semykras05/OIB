@@ -1,0 +1,17 @@
+/Users/semykras/OIB/P4.1. VernamCipher/bin/Debug/net11.0/P4.1. VernamCipher
+/Users/semykras/OIB/P4.1. VernamCipher/bin/Debug/net11.0/P4.1. VernamCipher.deps.json
+/Users/semykras/OIB/P4.1. VernamCipher/bin/Debug/net11.0/P4.1. VernamCipher.runtimeconfig.json
+/Users/semykras/OIB/P4.1. VernamCipher/bin/Debug/net11.0/P4.1. VernamCipher.runtimeconfig.dev.json
+/Users/semykras/OIB/P4.1. VernamCipher/bin/Debug/net11.0/P4.1. VernamCipher.dll
+/Users/semykras/OIB/P4.1. VernamCipher/bin/Debug/net11.0/P4.1. VernamCipher.pdb
+/Users/semykras/OIB/P4.1. VernamCipher/obj/Debug/net11.0/P4.1. VernamCipher.GeneratedMSBuildEditorConfig.editorconfig
+/Users/semykras/OIB/P4.1. VernamCipher/obj/Debug/net11.0/P4.1. VernamCipher.AssemblyInfoInputs.cache
+/Users/semykras/OIB/P4.1. VernamCipher/obj/Debug/net11.0/P4.1. VernamCipher.AssemblyInfo.cs
+/Users/semykras/OIB/P4.1. VernamCipher/obj/Debug/net11.0/P4.1. VernamCipher.csproj.CoreCompileInputs.cache
+/Users/semykras/OIB/P4.1. VernamCipher/obj/Debug/net11.0/P4.1. VernamCipher.sourcelink.json
+/Users/semykras/OIB/P4.1. VernamCipher/obj/Debug/net11.0/P4.1. VernamCipher.dll
+/Users/semykras/OIB/P4.1. VernamCipher/obj/Debug/net11.0/refint/P4.1. VernamCipher.dll
+/Users/semykras/OIB/P4.1. VernamCipher/obj/Debug/net11.0/P4.1. VernamCipher.pdb
+/Users/semykras/OIB/P4.1. VernamCipher/obj/Debug/net11.0/P4.1. VernamCipher.genruntimeconfig.cache
+/Users/semykras/OIB/P4.1. VernamCipher/obj/Debug/net11.0/ref/P4.1. VernamCipher.dll
+/Users/semykras/OIB/P4.1. VernamCipher/obj/Debug/net11.0/P4.1. Ve.0D5E8E09.Up2Date

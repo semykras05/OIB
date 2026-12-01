@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "P4.2. VernamCrack/1.0.0": {
+        "runtime": {
+          "P4.2. VernamCrack.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "P4.2. VernamCrack/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
