@@ -1,0 +1,17 @@
+/Users/semykras/OIB/P3.1. SaltedHash/bin/Debug/net11.0/P3.1. SaltedHash
+/Users/semykras/OIB/P3.1. SaltedHash/bin/Debug/net11.0/P3.1. SaltedHash.deps.json
+/Users/semykras/OIB/P3.1. SaltedHash/bin/Debug/net11.0/P3.1. SaltedHash.runtimeconfig.json
+/Users/semykras/OIB/P3.1. SaltedHash/bin/Debug/net11.0/P3.1. SaltedHash.runtimeconfig.dev.json
+/Users/semykras/OIB/P3.1. SaltedHash/bin/Debug/net11.0/P3.1. SaltedHash.dll
+/Users/semykras/OIB/P3.1. SaltedHash/bin/Debug/net11.0/P3.1. SaltedHash.pdb
+/Users/semykras/OIB/P3.1. SaltedHash/obj/Debug/net11.0/P3.1. SaltedHash.GeneratedMSBuildEditorConfig.editorconfig
+/Users/semykras/OIB/P3.1. SaltedHash/obj/Debug/net11.0/P3.1. SaltedHash.AssemblyInfoInputs.cache
+/Users/semykras/OIB/P3.1. SaltedHash/obj/Debug/net11.0/P3.1. SaltedHash.AssemblyInfo.cs
+/Users/semykras/OIB/P3.1. SaltedHash/obj/Debug/net11.0/P3.1. SaltedHash.csproj.CoreCompileInputs.cache
+/Users/semykras/OIB/P3.1. SaltedHash/obj/Debug/net11.0/P3.1. SaltedHash.sourcelink.json
+/Users/semykras/OIB/P3.1. SaltedHash/obj/Debug/net11.0/P3.1. SaltedHash.dll
+/Users/semykras/OIB/P3.1. SaltedHash/obj/Debug/net11.0/refint/P3.1. SaltedHash.dll
+/Users/semykras/OIB/P3.1. SaltedHash/obj/Debug/net11.0/P3.1. SaltedHash.pdb
+/Users/semykras/OIB/P3.1. SaltedHash/obj/Debug/net11.0/P3.1. SaltedHash.genruntimeconfig.cache
+/Users/semykras/OIB/P3.1. SaltedHash/obj/Debug/net11.0/ref/P3.1. SaltedHash.dll
+/Users/semykras/OIB/P3.1. SaltedHash/obj/Debug/net11.0/P3.1. Sa.5DCC8D44.Up2Date

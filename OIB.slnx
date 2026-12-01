@@ -4,4 +4,6 @@
   <Project Path="P2.1. Hashing/P2.1. Hashing.csproj" />
   <Project Path="P2.2. CrackMd5/P2.2. CrackMd5.csproj" />
   <Project Path="P2.3. HMAC/P2.3. HMAC.csproj" />
+  <Project Path="P3.1. SaltedHash/P3.1. SaltedHash.csproj" />
+  <Project Path="P3.2. PBKDF2/P3.2. PBKDF2.csproj" />
 </Solution>

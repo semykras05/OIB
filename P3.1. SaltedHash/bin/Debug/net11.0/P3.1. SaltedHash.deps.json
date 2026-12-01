@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "P3.1. SaltedHash/1.0.0": {
+        "runtime": {
+          "P3.1. SaltedHash.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "P3.1. SaltedHash/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

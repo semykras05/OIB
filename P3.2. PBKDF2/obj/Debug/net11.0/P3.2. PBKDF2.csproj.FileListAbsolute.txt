@@ -1,0 +1,17 @@
+/Users/semykras/OIB/P3.2. PBKDF2/bin/Debug/net11.0/P3.2. PBKDF2
+/Users/semykras/OIB/P3.2. PBKDF2/bin/Debug/net11.0/P3.2. PBKDF2.deps.json
+/Users/semykras/OIB/P3.2. PBKDF2/bin/Debug/net11.0/P3.2. PBKDF2.runtimeconfig.json
+/Users/semykras/OIB/P3.2. PBKDF2/bin/Debug/net11.0/P3.2. PBKDF2.runtimeconfig.dev.json
+/Users/semykras/OIB/P3.2. PBKDF2/bin/Debug/net11.0/P3.2. PBKDF2.dll
+/Users/semykras/OIB/P3.2. PBKDF2/bin/Debug/net11.0/P3.2. PBKDF2.pdb
+/Users/semykras/OIB/P3.2. PBKDF2/obj/Debug/net11.0/P3.2. PBKDF2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/semykras/OIB/P3.2. PBKDF2/obj/Debug/net11.0/P3.2. PBKDF2.AssemblyInfoInputs.cache
+/Users/semykras/OIB/P3.2. PBKDF2/obj/Debug/net11.0/P3.2. PBKDF2.AssemblyInfo.cs
+/Users/semykras/OIB/P3.2. PBKDF2/obj/Debug/net11.0/P3.2. PBKDF2.csproj.CoreCompileInputs.cache
+/Users/semykras/OIB/P3.2. PBKDF2/obj/Debug/net11.0/P3.2. PBKDF2.sourcelink.json
+/Users/semykras/OIB/P3.2. PBKDF2/obj/Debug/net11.0/P3.2. PBKDF2.dll
+/Users/semykras/OIB/P3.2. PBKDF2/obj/Debug/net11.0/refint/P3.2. PBKDF2.dll
+/Users/semykras/OIB/P3.2. PBKDF2/obj/Debug/net11.0/P3.2. PBKDF2.pdb
+/Users/semykras/OIB/P3.2. PBKDF2/obj/Debug/net11.0/P3.2. PBKDF2.genruntimeconfig.cache
+/Users/semykras/OIB/P3.2. PBKDF2/obj/Debug/net11.0/ref/P3.2. PBKDF2.dll
+/Users/semykras/OIB/P3.2. PBKDF2/obj/Debug/net11.0/P3.2. PB.87EBA9B4.Up2Date
