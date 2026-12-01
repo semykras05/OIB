@@ -22,17 +22,17 @@ namespace CrackMd5
             Stopwatch sw = Stopwatch.StartNew();
             string foundPassword = "";
 
-            // Паралельний перебір на всіх ядрах процесора (займає кілька секунд)
+            // Паралельний перебір на всіх ядрах процесора
             Parallel.For(0, 100_000_000, (i, state) =>
             {
-                string candidate = i.ToString("D8"); // формує 8 цифр, напр. 00042159
-                byte[] bytes = Encoding.UTF8.GetBytes(candidate);
+                string candidate = i.ToString("D8");
+                byte[] bytes = Encoding.Unicode.GetBytes(candidate);
                 byte[] hash = MD5.HashData(bytes);
 
                 if (new Guid(hash) == targetGuid)
                 {
                     foundPassword = candidate;
-                    state.Stop(); // зупиняємо пошук, щойно знайшли пароль
+                    state.Stop();
                 }
             });
 
