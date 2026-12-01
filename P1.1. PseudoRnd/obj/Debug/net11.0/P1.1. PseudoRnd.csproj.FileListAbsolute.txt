@@ -1,0 +1,16 @@
+/Users/semykras/OIB/P1.1. PseudoRnd/bin/Debug/net11.0/P1.1. PseudoRnd
+/Users/semykras/OIB/P1.1. PseudoRnd/bin/Debug/net11.0/P1.1. PseudoRnd.deps.json
+/Users/semykras/OIB/P1.1. PseudoRnd/bin/Debug/net11.0/P1.1. PseudoRnd.runtimeconfig.json
+/Users/semykras/OIB/P1.1. PseudoRnd/bin/Debug/net11.0/P1.1. PseudoRnd.runtimeconfig.dev.json
+/Users/semykras/OIB/P1.1. PseudoRnd/bin/Debug/net11.0/P1.1. PseudoRnd.dll
+/Users/semykras/OIB/P1.1. PseudoRnd/bin/Debug/net11.0/P1.1. PseudoRnd.pdb
+/Users/semykras/OIB/P1.1. PseudoRnd/obj/Debug/net11.0/P1.1. PseudoRnd.GeneratedMSBuildEditorConfig.editorconfig
+/Users/semykras/OIB/P1.1. PseudoRnd/obj/Debug/net11.0/P1.1. PseudoRnd.AssemblyInfoInputs.cache
+/Users/semykras/OIB/P1.1. PseudoRnd/obj/Debug/net11.0/P1.1. PseudoRnd.AssemblyInfo.cs
+/Users/semykras/OIB/P1.1. PseudoRnd/obj/Debug/net11.0/P1.1. PseudoRnd.csproj.CoreCompileInputs.cache
+/Users/semykras/OIB/P1.1. PseudoRnd/obj/Debug/net11.0/P1.1. PseudoRnd.dll
+/Users/semykras/OIB/P1.1. PseudoRnd/obj/Debug/net11.0/refint/P1.1. PseudoRnd.dll
+/Users/semykras/OIB/P1.1. PseudoRnd/obj/Debug/net11.0/P1.1. PseudoRnd.pdb
+/Users/semykras/OIB/P1.1. PseudoRnd/obj/Debug/net11.0/P1.1. PseudoRnd.genruntimeconfig.cache
+/Users/semykras/OIB/P1.1. PseudoRnd/obj/Debug/net11.0/ref/P1.1. PseudoRnd.dll
+/Users/semykras/OIB/P1.1. PseudoRnd/obj/Debug/net11.0/P1.1. Ps.64D37A26.Up2Date

@@ -1,0 +1,16 @@
+/Users/semykras/OIB/P1.2. SecureRnd/bin/Debug/net11.0/P1.2. SecureRnd
+/Users/semykras/OIB/P1.2. SecureRnd/bin/Debug/net11.0/P1.2. SecureRnd.deps.json
+/Users/semykras/OIB/P1.2. SecureRnd/bin/Debug/net11.0/P1.2. SecureRnd.runtimeconfig.json
+/Users/semykras/OIB/P1.2. SecureRnd/bin/Debug/net11.0/P1.2. SecureRnd.runtimeconfig.dev.json
+/Users/semykras/OIB/P1.2. SecureRnd/bin/Debug/net11.0/P1.2. SecureRnd.dll
+/Users/semykras/OIB/P1.2. SecureRnd/bin/Debug/net11.0/P1.2. SecureRnd.pdb
+/Users/semykras/OIB/P1.2. SecureRnd/obj/Debug/net11.0/P1.2. SecureRnd.GeneratedMSBuildEditorConfig.editorconfig
+/Users/semykras/OIB/P1.2. SecureRnd/obj/Debug/net11.0/P1.2. SecureRnd.AssemblyInfoInputs.cache
+/Users/semykras/OIB/P1.2. SecureRnd/obj/Debug/net11.0/P1.2. SecureRnd.AssemblyInfo.cs
+/Users/semykras/OIB/P1.2. SecureRnd/obj/Debug/net11.0/P1.2. SecureRnd.csproj.CoreCompileInputs.cache
+/Users/semykras/OIB/P1.2. SecureRnd/obj/Debug/net11.0/P1.2. SecureRnd.dll
+/Users/semykras/OIB/P1.2. SecureRnd/obj/Debug/net11.0/refint/P1.2. SecureRnd.dll
+/Users/semykras/OIB/P1.2. SecureRnd/obj/Debug/net11.0/P1.2. SecureRnd.pdb
+/Users/semykras/OIB/P1.2. SecureRnd/obj/Debug/net11.0/P1.2. SecureRnd.genruntimeconfig.cache
+/Users/semykras/OIB/P1.2. SecureRnd/obj/Debug/net11.0/ref/P1.2. SecureRnd.dll
+/Users/semykras/OIB/P1.2. SecureRnd/obj/Debug/net11.0/P1.2. Se.9C5C9352.Up2Date
