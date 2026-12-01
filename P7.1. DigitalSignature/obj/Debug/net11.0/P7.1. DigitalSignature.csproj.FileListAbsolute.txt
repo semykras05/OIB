@@ -1,0 +1,17 @@
+/Users/semykras/OIB/P7.1. DigitalSignature/bin/Debug/net11.0/P7.1. DigitalSignature
+/Users/semykras/OIB/P7.1. DigitalSignature/bin/Debug/net11.0/P7.1. DigitalSignature.deps.json
+/Users/semykras/OIB/P7.1. DigitalSignature/bin/Debug/net11.0/P7.1. DigitalSignature.runtimeconfig.json
+/Users/semykras/OIB/P7.1. DigitalSignature/bin/Debug/net11.0/P7.1. DigitalSignature.runtimeconfig.dev.json
+/Users/semykras/OIB/P7.1. DigitalSignature/bin/Debug/net11.0/P7.1. DigitalSignature.dll
+/Users/semykras/OIB/P7.1. DigitalSignature/bin/Debug/net11.0/P7.1. DigitalSignature.pdb
+/Users/semykras/OIB/P7.1. DigitalSignature/obj/Debug/net11.0/P7.1. DigitalSignature.GeneratedMSBuildEditorConfig.editorconfig
+/Users/semykras/OIB/P7.1. DigitalSignature/obj/Debug/net11.0/P7.1. DigitalSignature.AssemblyInfoInputs.cache
+/Users/semykras/OIB/P7.1. DigitalSignature/obj/Debug/net11.0/P7.1. DigitalSignature.AssemblyInfo.cs
+/Users/semykras/OIB/P7.1. DigitalSignature/obj/Debug/net11.0/P7.1. DigitalSignature.csproj.CoreCompileInputs.cache
+/Users/semykras/OIB/P7.1. DigitalSignature/obj/Debug/net11.0/P7.1. DigitalSignature.sourcelink.json
+/Users/semykras/OIB/P7.1. DigitalSignature/obj/Debug/net11.0/P7.1. DigitalSignature.dll
+/Users/semykras/OIB/P7.1. DigitalSignature/obj/Debug/net11.0/refint/P7.1. DigitalSignature.dll
+/Users/semykras/OIB/P7.1. DigitalSignature/obj/Debug/net11.0/P7.1. DigitalSignature.pdb
+/Users/semykras/OIB/P7.1. DigitalSignature/obj/Debug/net11.0/P7.1. DigitalSignature.genruntimeconfig.cache
+/Users/semykras/OIB/P7.1. DigitalSignature/obj/Debug/net11.0/ref/P7.1. DigitalSignature.dll
+/Users/semykras/OIB/P7.1. DigitalSignature/obj/Debug/net11.0/P7.1. Di.A053005B.Up2Date

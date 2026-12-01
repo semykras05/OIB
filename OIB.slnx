@@ -12,4 +12,5 @@
   <Project Path="P5.2. SymmetricPBKDF2/P5.2. SymmetricPBKDF2.csproj" />
   <Project Path="P6.1. RsaInMemory/P6.1. RsaInMemory.csproj" />
   <Project Path="P6.2. RsaContainerAndXml/P6.2. RsaContainerAndXml.csproj" />
+  <Project Path="P7.1. DigitalSignature/P7.1. DigitalSignature.csproj" />
 </Solution>
