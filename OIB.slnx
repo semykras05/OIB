@@ -1,4 +1,7 @@
 <Solution>
   <Project Path="P1.1. PseudoRnd/P1.1. PseudoRnd.csproj" />
   <Project Path="P1.2. SecureRnd/P1.2. SecureRnd.csproj" />
+  <Project Path="P2.1. Hashing/P2.1. Hashing.csproj" />
+  <Project Path="P2.2. CrackMd5/P2.2. CrackMd5.csproj" />
+  <Project Path="P2.3. HMAC/P2.3. HMAC.csproj" />
 </Solution>

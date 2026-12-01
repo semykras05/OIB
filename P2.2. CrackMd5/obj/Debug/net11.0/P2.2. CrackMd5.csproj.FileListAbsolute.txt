@@ -1,0 +1,17 @@
+/Users/semykras/OIB/P2.2. CrackMd5/bin/Debug/net11.0/P2.2. CrackMd5
+/Users/semykras/OIB/P2.2. CrackMd5/bin/Debug/net11.0/P2.2. CrackMd5.deps.json
+/Users/semykras/OIB/P2.2. CrackMd5/bin/Debug/net11.0/P2.2. CrackMd5.runtimeconfig.json
+/Users/semykras/OIB/P2.2. CrackMd5/bin/Debug/net11.0/P2.2. CrackMd5.runtimeconfig.dev.json
+/Users/semykras/OIB/P2.2. CrackMd5/bin/Debug/net11.0/P2.2. CrackMd5.dll
+/Users/semykras/OIB/P2.2. CrackMd5/bin/Debug/net11.0/P2.2. CrackMd5.pdb
+/Users/semykras/OIB/P2.2. CrackMd5/obj/Debug/net11.0/P2.2. CrackMd5.GeneratedMSBuildEditorConfig.editorconfig
+/Users/semykras/OIB/P2.2. CrackMd5/obj/Debug/net11.0/P2.2. CrackMd5.AssemblyInfoInputs.cache
+/Users/semykras/OIB/P2.2. CrackMd5/obj/Debug/net11.0/P2.2. CrackMd5.AssemblyInfo.cs
+/Users/semykras/OIB/P2.2. CrackMd5/obj/Debug/net11.0/P2.2. CrackMd5.csproj.CoreCompileInputs.cache
+/Users/semykras/OIB/P2.2. CrackMd5/obj/Debug/net11.0/P2.2. CrackMd5.sourcelink.json
+/Users/semykras/OIB/P2.2. CrackMd5/obj/Debug/net11.0/P2.2. CrackMd5.dll
+/Users/semykras/OIB/P2.2. CrackMd5/obj/Debug/net11.0/refint/P2.2. CrackMd5.dll
+/Users/semykras/OIB/P2.2. CrackMd5/obj/Debug/net11.0/P2.2. CrackMd5.pdb
+/Users/semykras/OIB/P2.2. CrackMd5/obj/Debug/net11.0/P2.2. CrackMd5.genruntimeconfig.cache
+/Users/semykras/OIB/P2.2. CrackMd5/obj/Debug/net11.0/ref/P2.2. CrackMd5.dll
+/Users/semykras/OIB/P2.2. CrackMd5/obj/Debug/net11.0/P2.2. Cr.ACC7212B.Up2Date

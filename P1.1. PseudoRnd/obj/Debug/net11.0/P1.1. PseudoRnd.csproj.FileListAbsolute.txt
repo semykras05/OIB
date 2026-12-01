@@ -14,3 +14,4 @@
 /Users/semykras/OIB/P1.1. PseudoRnd/obj/Debug/net11.0/P1.1. PseudoRnd.genruntimeconfig.cache
 /Users/semykras/OIB/P1.1. PseudoRnd/obj/Debug/net11.0/ref/P1.1. PseudoRnd.dll
 /Users/semykras/OIB/P1.1. PseudoRnd/obj/Debug/net11.0/P1.1. Ps.64D37A26.Up2Date
+/Users/semykras/OIB/P1.1. PseudoRnd/obj/Debug/net11.0/P1.1. PseudoRnd.sourcelink.json

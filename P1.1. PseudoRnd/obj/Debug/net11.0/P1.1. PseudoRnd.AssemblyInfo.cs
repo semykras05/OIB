@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("P1.1. PseudoRnd")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f2dd898a70d02b98f50d77108eb74c36b6e587a7")]
 [assembly: System.Reflection.AssemblyProductAttribute("P1.1. PseudoRnd")]
 [assembly: System.Reflection.AssemblyTitleAttribute("P1.1. PseudoRnd")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

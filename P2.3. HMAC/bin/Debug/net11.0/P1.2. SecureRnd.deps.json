@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "P1.2. SecureRnd/1.0.0": {
+        "runtime": {
+          "P1.2. SecureRnd.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "P1.2. SecureRnd/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
