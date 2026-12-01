@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("P3.2. PBKDF2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7e38d3a02db029abd3541262dda682abd86cd079")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3f4216a54728a81ede82b68488a8a2feac2b1afb")]
 [assembly: System.Reflection.AssemblyProductAttribute("P3.2. PBKDF2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("P3.2. PBKDF2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

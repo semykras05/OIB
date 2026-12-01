@@ -13,19 +13,29 @@ namespace Pbkdf2App
 
             Console.WriteLine("=== Дослідження часу роботи алгоритму PBKDF2 ===\n");
             Console.Write("Введіть номер вашого варіанта (номер у списку групи): ");
-            int variant = int.Parse(Console.ReadLine() ?? "1");
+            int variant = int.Parse(Console.ReadLine() ?? "16");
 
             int startIterations = variant * 10_000;
             int step = 50_000;
             int pointsCount = 10;
-            int repeats = 3; // середнє за 3 запуски для точності (як у методичці)
+            int repeats = 3; // середнє за 3 запуски для точності
 
             byte[] passwordBytes = Encoding.UTF8.GetBytes("MySuperPassword2026!");
             byte[] salt = PBKDF2.GenerateSalt(32);
 
+            // Перевірка підтримки MD5 у .NET (фіксуємо, що .NET блокує MD5 як небезпечний)
+            try
+            {
+                new PBKDF2(HashAlgorithmName.MD5).HashPassword(passwordBytes, salt, 1000);
+            }
+            catch (CryptographicException)
+            {
+                Console.WriteLine("\nПримітка: алгоритм MD5 не підтримується Rfc2898DeriveBytes у .NET через низьку криптостійкість.");
+            }
+
+            // 4 підтримувані алгоритми (як на рис. 4 методички)
             HashAlgorithmName[] algorithms =
             {
-                HashAlgorithmName.MD5,
                 HashAlgorithmName.SHA1,
                 HashAlgorithmName.SHA256,
                 HashAlgorithmName.SHA384,
@@ -39,8 +49,8 @@ namespace Pbkdf2App
             new PBKDF2(HashAlgorithmName.SHA256).HashPassword(passwordBytes, salt, 1000);
 
             // Заголовок таблиці
-            Console.WriteLine($"{"Ітерації",10} | {"MD5 (мс)",10} | {"SHA1 (мс)",10} | {"SHA256 (мс)",11} | {"SHA384 (мс)",11} | {"SHA512 (мс)",11}");
-            Console.WriteLine(new string('-', 76));
+            Console.WriteLine($"{"Ітерації",10} | {"SHA1 (мс)",10} | {"SHA256 (мс)",11} | {"SHA384 (мс)",11} | {"SHA512 (мс)",11}");
+            Console.WriteLine(new string('-', 63));
 
             for (int i = 0; i < pointsCount; i++)
             {
@@ -63,7 +73,7 @@ namespace Pbkdf2App
                     avgTimes[a] = (double)totalMs / repeats;
                 }
 
-                Console.WriteLine($"{iterations,10} | {avgTimes[0],10:F1} | {avgTimes[1],10:F1} | {avgTimes[2],11:F1} | {avgTimes[3],11:F1} | {avgTimes[4],11:F1}");
+                Console.WriteLine($"{iterations,10} | {avgTimes[0],10:F1} | {avgTimes[1],11:F1} | {avgTimes[2],11:F1} | {avgTimes[3],11:F1}");
             }
 
             Console.WriteLine("\nПриклад згенерованого хешу PBKDF2 (SHA256):");
