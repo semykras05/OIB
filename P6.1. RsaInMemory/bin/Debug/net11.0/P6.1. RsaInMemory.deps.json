@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "P6.1. RsaInMemory/1.0.0": {
+        "runtime": {
+          "P6.1. RsaInMemory.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "P6.1. RsaInMemory/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

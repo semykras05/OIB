@@ -1,0 +1,17 @@
+/Users/semykras/OIB/P6.1. RsaInMemory/bin/Debug/net11.0/P6.1. RsaInMemory
+/Users/semykras/OIB/P6.1. RsaInMemory/bin/Debug/net11.0/P6.1. RsaInMemory.deps.json
+/Users/semykras/OIB/P6.1. RsaInMemory/bin/Debug/net11.0/P6.1. RsaInMemory.runtimeconfig.json
+/Users/semykras/OIB/P6.1. RsaInMemory/bin/Debug/net11.0/P6.1. RsaInMemory.runtimeconfig.dev.json
+/Users/semykras/OIB/P6.1. RsaInMemory/bin/Debug/net11.0/P6.1. RsaInMemory.dll
+/Users/semykras/OIB/P6.1. RsaInMemory/bin/Debug/net11.0/P6.1. RsaInMemory.pdb
+/Users/semykras/OIB/P6.1. RsaInMemory/obj/Debug/net11.0/P6.1. RsaInMemory.GeneratedMSBuildEditorConfig.editorconfig
+/Users/semykras/OIB/P6.1. RsaInMemory/obj/Debug/net11.0/P6.1. RsaInMemory.AssemblyInfoInputs.cache
+/Users/semykras/OIB/P6.1. RsaInMemory/obj/Debug/net11.0/P6.1. RsaInMemory.AssemblyInfo.cs
+/Users/semykras/OIB/P6.1. RsaInMemory/obj/Debug/net11.0/P6.1. RsaInMemory.csproj.CoreCompileInputs.cache
+/Users/semykras/OIB/P6.1. RsaInMemory/obj/Debug/net11.0/P6.1. RsaInMemory.sourcelink.json
+/Users/semykras/OIB/P6.1. RsaInMemory/obj/Debug/net11.0/P6.1. RsaInMemory.dll
+/Users/semykras/OIB/P6.1. RsaInMemory/obj/Debug/net11.0/refint/P6.1. RsaInMemory.dll
+/Users/semykras/OIB/P6.1. RsaInMemory/obj/Debug/net11.0/P6.1. RsaInMemory.pdb
+/Users/semykras/OIB/P6.1. RsaInMemory/obj/Debug/net11.0/P6.1. RsaInMemory.genruntimeconfig.cache
+/Users/semykras/OIB/P6.1. RsaInMemory/obj/Debug/net11.0/ref/P6.1. RsaInMemory.dll
+/Users/semykras/OIB/P6.1. RsaInMemory/obj/Debug/net11.0/P6.1. Rs.684CE47C.Up2Date
